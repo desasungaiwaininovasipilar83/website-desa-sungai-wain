@@ -1,5 +1,5 @@
 {
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/api" }
-  ]
+  "public": "public",
+  "buildCommand": "npm install",
+  "installCommand": "npm install"
 }
